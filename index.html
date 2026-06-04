@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9. Sınıf Matematik Klavyeli Çalışma Modu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .soru-kutusu {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+        }
+        .soru-metni {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        /* Klavyeyle yazı yazacağın alan */
+        .klavye-input {
+            width: 100%;
+            height: 100px;
+            padding: 12px;
+            border: 2px solid #bdc3c7;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            resize: vertical;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+            margin-top: 10px;
+            background-color: #fafafa;
+        }
+        .klavye-input:focus {
+            border-color: #3498db;
+            outline: none;
+            background-color: #fff;
+        }
+        .cozum-butonu {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .cozum-butonu:hover {
+            background-color: #d35400;
+        }
+        .cozum-icerik {
+            display: none;
+            background-color: #f9f9f9;
+            border-left: 4px solid #e67e22;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 0 5px 5px 0;
+            font-style: italic;
+        }
+    </style>
+    <script>
+        function cozumGoster(id) {
+            var x = document.getElementById(id);
+            if (x.style.display === "none" || x.style.display === "") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div class="header">
+        <h2>9. Sınıf Matematik 2. Dönem 2. Yazılı</h2>
+        <p>⌨️ Kalemsiz / Klavyeyle Çözüm Modu</p>
+    </div>
+
+    <!-- SORU 1 -->
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 1: (2x - 3) / 4 - (x + 1) / 2 = 1 denklemini sağlayan x gerçek sayısını bulunuz.</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarınızı ve cevabınızı buraya klavyeyle yazabilirsiniz..."></textarea>
+        <button class="cozum-butonu" onclick="cozumGoster('cozum1')">Çözümü Kontrol Et</button>
+        <div id="cozum1" class="cozum-icerik">
+            <b>Çözüm:</b> Paydalar 4'te eşitlenirse; (2x - 3) - 2(x + 1) = 4 <br>
+            2x - 3 - 2x - 2 = 4  =>  -5 = 4 (Çelişki). <br>
+            Denklemin gerçek sayılarda çözümü yoktur. Cevap: Boş Küme (Ø)
+        </div>
+    </div>
+
+    <!-- SORU 2 -->
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 2: Bir annenin yaşı, iki çocuğunun yaşları toplamının 3 katıdır. 4 yıl sonra annenin yaşı, çocuklarının yaşları toplamının 2 katından 2 fazla olacağına göre, annenin bugünkü yaşı kaçtır?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarınızı ve cevabınızı buraya klavyeyle yazabilirsiniz..."></textarea>
+        <button class="cozum-butonu" onclick="cozumGoster('cozum2')">Çözümü Kontrol Et</button>
+        <div id="cozum2" class="cozum-icerik">
+            <b>Çözüm:</b> Çocuklar toplamı = x, Anne = 3x. <br>
+            4 yıl sonra: Anne = 3x + 4, Çocuklar toplamı = x + 8 (İki çocuk olduğu için 4+4 artar). <br>
+            3x + 4 = 2(x + 8) + 2  =>  3x + 4 = 2x + 18  =>  x = 14. <br>
+            Annenin bugünkü yaşı: 3x = 3 * 14 = 42.
+        </div>
+    </div>
+
+    <!-- SORU 3 -->
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 3: Bir araç A kentinden B kentine 80 km/s hızla gitmiş ve hiç durmadan 120 km/s hızla geri dönmüştür. Yolculuk toplam 5 saat sürdüğüne göre, A ile B arası kaç km'dir?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarınızı ve cevabınızı buraya klavyeyle yazabilirsiniz..."></textarea>
+        <button class="cozum-butonu" onclick="cozumGoster('cozum3')">Çözümü Kontrol Et</button>
+        <div id="cozum3" class="cozum-icerik">
+            <b>Çözüm:</b> Yol = d olsun. Gidiş süresi d/80, dönüş süresi d/120. <br>
+            d/80 + d/120 = 5  (Paydalar 240'ta eşitlenir) <br>
+            (3d + 2d) / 240 = 5  =>  5d / 240 = 5  =>  d = 240 km.
+        </div>
+    </div>
+
+</body>
+</html>
+
