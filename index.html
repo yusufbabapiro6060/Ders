@@ -3,83 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>9. Sınıf Matematik Klavyeli Çalışma Modu</title>
+    <title>9. Sınıf Matematik 2. Dönem 2. Yazılı Provası (Klavyeli Mod)</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f6;
-            color: #333;
+            background-color: #f0f3f5;
+            color: #2c3e50;
             line-height: 1.6;
             padding: 20px;
-            max-width: 800px;
+            max-width: 850px;
             margin: 0 auto;
         }
         .header {
-            background-color: #2c3e50;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
             color: white;
-            padding: 20px;
-            border-radius: 10px;
+            padding: 25px;
+            border-radius: 12px;
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
         }
         .soru-kutusu {
             background: white;
-            padding: 20px;
+            padding: 22px;
             border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
             margin-bottom: 25px;
+            border-left: 5px solid #2a5298;
         }
         .soru-metni {
-            font-weight: bold;
-            font-size: 1.1rem;
-            margin-bottom: 10px;
+            font-weight: 600;
+            font-size: 1.15rem;
+            margin-bottom: 12px;
         }
-        /* Klavyeyle yazı yazacağın alan */
+        .puan {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        /* Klavyeyle cevap yazma alanı */
         .klavye-input {
             width: 100%;
-            height: 100px;
+            height: 110px;
             padding: 12px;
-            border: 2px solid #bdc3c7;
-            border-radius: 6px;
+            border: 2px solid #dcdde1;
+            border-radius: 8px;
             font-family: inherit;
             font-size: 1rem;
             resize: vertical;
             box-sizing: border-box;
-            transition: border-color 0.3s;
-            margin-top: 10px;
-            background-color: #fafafa;
+            transition: all 0.3s;
+            margin-top: 12px;
+            background-color: #fdfdfd;
         }
         .klavye-input:focus {
-            border-color: #3498db;
+            border-color: #2a5298;
             outline: none;
             background-color: #fff;
+            box-shadow: 0 0 8px rgba(42, 82, 152, 0.2);
         }
         .cozum-butonu {
-            background-color: #e67e22;
+            background-color: #27ae60;
             color: white;
             border: none;
-            padding: 8px 15px;
-            margin-top: 10px;
-            border-radius: 5px;
+            padding: 9px 18px;
+            margin-top: 12px;
+            border-radius: 6px;
             cursor: pointer;
             font-weight: bold;
-            display: inline-block;
+            transition: background 0.2s;
         }
         .cozum-butonu:hover {
-            background-color: #d35400;
+            background-color: #219653;
         }
         .cozum-icerik {
             display: none;
-            background-color: #f9f9f9;
-            border-left: 4px solid #e67e22;
+            background-color: #f9fbf9;
+            border-left: 4px solid #27ae60;
             padding: 15px;
-            margin-top: 10px;
-            border-radius: 0 5px 5px 0;
-            font-style: italic;
+            margin-top: 12px;
+            border-radius: 0 8px 8px 0;
+            font-size: 1rem;
+            color: #1e824c;
         }
     </style>
     <script>
-        function cozumGoster(id) {
+        function acKapat(id) {
             var x = document.getElementById(id);
             if (x.style.display === "none" || x.style.display === "") {
                 x.style.display = "block";
@@ -92,47 +101,163 @@
 <body>
 
     <div class="header">
-        <h2>9. Sınıf Matematik 2. Dönem 2. Yazılı</h2>
-        <p>⌨️ Kalemsiz / Klavyeyle Çözüm Modu</p>
+        <h1>9. Sınıf Matematik 2. Dönem 2. Yazılı Provası</h1>
+        <p>⌨️ Kalemsiz Doldurulabilir / 10 Klasik Soru / Geniş Kapsamlı Sınav Modu</p>
     </div>
 
-    <!-- SORU 1 -->
     <div class="soru-kutusu">
-        <div class="soru-metni">Soru 1: (2x - 3) / 4 - (x + 1) / 2 = 1 denklemini sağlayan x gerçek sayısını bulunuz.</div>
-        <textarea class="klavye-input" placeholder="Çözüm adımlarınızı ve cevabınızı buraya klavyeyle yazabilirsiniz..."></textarea>
-        <button class="cozum-butonu" onclick="cozumGoster('cozum1')">Çözümü Kontrol Et</button>
-        <div id="cozum1" class="cozum-icerik">
-            <b>Çözüm:</b> Paydalar 4'te eşitlenirse; (2x - 3) - 2(x + 1) = 4 <br>
-            2x - 3 - 2x - 2 = 4  =>  -5 = 4 (Çelişki). <br>
-            Denklemin gerçek sayılarda çözümü yoktur. Cevap: Boş Küme (Ø)
+        <div class="soru-metni">Soru 1 <span class="puan">(10 Puan)</span>: <br>
+        3(x - 2) - 2(2x + 1) = 4 - (x - 3) denklemini sağlayan x değerini bulunuz.</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c1')">Çözümü Göster/Gizle</button>
+        <div id="c1" class="cozum-icerik">
+            <b>Çözüm:</b> Parantezleri dağıtalım:<br>
+            3x - 6 - 4x - 2 = 4 - x + 3<br>
+            -x - 8 = 7 - x<br>
+            -x + x = 7 + 8 => 0 = 15 olur. Bu imkansız bir durumdur.<br>
+            <b>Cevap:</b> Denklemin çözüm kümesi boş kümedir (Ø).
         </div>
     </div>
 
-    <!-- SORU 2 -->
     <div class="soru-kutusu">
-        <div class="soru-metni">Soru 2: Bir annenin yaşı, iki çocuğunun yaşları toplamının 3 katıdır. 4 yıl sonra annenin yaşı, çocuklarının yaşları toplamının 2 katından 2 fazla olacağına göre, annenin bugünkü yaşı kaçtır?</div>
-        <textarea class="klavye-input" placeholder="Çözüm adımlarınızı ve cevabınızı buraya klavyeyle yazabilirsiniz..."></textarea>
-        <button class="cozum-butonu" onclick="cozumGoster('cozum2')">Çözümü Kontrol Et</button>
-        <div id="cozum2" class="cozum-icerik">
-            <b>Çözüm:</b> Çocuklar toplamı = x, Anne = 3x. <br>
-            4 yıl sonra: Anne = 3x + 4, Çocuklar toplamı = x + 8 (İki çocuk olduğu için 4+4 artar). <br>
-            3x + 4 = 2(x + 8) + 2  =>  3x + 4 = 2x + 18  =>  x = 14. <br>
-            Annenin bugünkü yaşı: 3x = 3 * 14 = 42.
+        <div class="soru-metni">Soru 2 <span class="puan">(10 Puan)</span>: <br>
+        x ve y gerçek sayılardır. <br>
+        -3 &lt; x &le; 4 <br>
+        1 &le; y &lt; 5 <br>
+        olduğuna göre, (3x - 2y) ifadesinin alabileceği en büyük tam sayı değeri kaçtır?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c2')">Çözümü Göster/Gizle</button>
+        <div id="c2" class="cozum-icerik">
+            <b>Çözüm:</b> İfadeleri istenen katsayılarla genişletelim:<br>
+            3 ile çarpalım: -9 &lt; 3x &le; 12<br>
+            -2 ile çarpalım (eşitsizlik yön değiştirir): -10 &lt; -2y &le; -2<br>
+            Taraf tarafa toplayalım: -19 &lt; 3x - 2y &le; 10<br>
+            Bu aralıktaki en büyük tam sayı değeri 10'dur.<br>
+            <b>Cevap:</b> 10
         </div>
     </div>
 
-    <!-- SORU 3 -->
     <div class="soru-kutusu">
-        <div class="soru-metni">Soru 3: Bir araç A kentinden B kentine 80 km/s hızla gitmiş ve hiç durmadan 120 km/s hızla geri dönmüştür. Yolculuk toplam 5 saat sürdüğüne göre, A ile B arası kaç km'dir?</div>
-        <textarea class="klavye-input" placeholder="Çözüm adımlarınızı ve cevabınızı buraya klavyeyle yazabilirsiniz..."></textarea>
-        <button class="cozum-butonu" onclick="cozumGoster('cozum3')">Çözümü Kontrol Et</button>
-        <div id="cozum3" class="cozum-icerik">
-            <b>Çözüm:</b> Yol = d olsun. Gidiş süresi d/80, dönüş süresi d/120. <br>
-            d/80 + d/120 = 5  (Paydalar 240'ta eşitlenir) <br>
-            (3d + 2d) / 240 = 5  =>  5d / 240 = 5  =>  d = 240 km.
+        <div class="soru-metni">Soru 3 <span class="puan">(10 Puan)</span>: <br>
+        |2x - 5| &le; 7 eşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c3')">Çözümü Göster/Gizle</button>
+        <div id="c3" class="cozum-icerik">
+            <b>Çözüm:</b> Mutlak değer kuralına göre açalım:<br>
+            -7 &le; 2x - 5 &le; 7<br>
+            Her tarafa 5 ekleyelim: -2 &le; 2x &le; 12<br>
+            Her tarafı 2'ye bölelim: -1 &le; x &le; 6<br>
+            x değerleri: -1, 0, 1, 2, 3, 4, 5, 6<br>
+            Toplamı: (-1) + 0 + 1 + 2 + 3 + 4 + 5 + 6 = 20<br>
+            <b>Cevap:</b> 20
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 4 <span class="puan">(10 Puan)</span>: <br>
+        (2<sup>x+1</sup>) + (2<sup>x</sup>) + (2<sup>x-1</sup>) = 56 olduğuna göre, x kaçtır?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c4')">Çözümü Göster/Gizle</button>
+        <div id="c4" class="cozum-icerik">
+            <b>Çözüm:</b> İfadeleri 2<sup>x</sup> parantezine alacak şekilde ayıralım:<br>
+            2<sup>x</sup> * 2 + 2<sup>x</sup> + 2<sup>x</sup> / 2 = 56<br>
+            2<sup>x</sup> * (2 + 1 + 1/2) = 56<br>
+            2<sup>x</sup> * (7/2) = 56<br>
+            2<sup>x</sup> = 56 * 2 / 7  => 2<sup>x</sup> = 8 * 2  => 2<sup>x</sup> = 16<br>
+            16 = 2<sup>4</sup> olduğundan x = 4 bulunur.<br>
+            <b>Cevap:</b> 4
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 5 <span class="puan">(10 Puan)</span>: <br>
+        Bir sınıftaki kız öğrencilerin sayısının erkek öğrencilerin sayısına oranı 3/4'tür. Bu sınıfa 2 kız katılır ve sınıftan 4 erkek ayrılırsa yeni oran 4/5 olmaktadır. Başlangıçta sınıfta kaç öğrenci vardır?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c5')">Çözümü Göster/Gizle</button>
+        <div id="c5" class="cozum-icerik">
+            <b>Çözüm:</b> Kızlar = 3k, Erkekler = 4k olsun. Toplam sınıf = 7k.<br>
+            Yeni durum: (3k + 2) / (4k - 4) = 4/5<br>
+            İçler dışlar çarpımı: 5*(3k + 2) = 4*(4k - 4)<br>
+            15k + 10 = 16k - 16<br>
+            16k - 15k = 10 + 16  => k = 26.<br>
+            Başlangıçtaki toplam öğrenci: 7k = 7 * 26 = 182.<br>
+            <b>Cevap:</b> 182
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 6 <span class="puan">(10 Puan)</span>: <br>
+        Yaşları 6, 9 ve 15 olan üç kardeşe bir miktar para yaşları ile doğru orantılı olarak paylaştırılıyor. En büyük kardeş, en küçük kardeşten 72 TL fazla aldığına göre, paylaştırılan toplam para kaç TL'dir?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c6')">Çözümü Göster/Gizle</button>
+        <div id="c6" class="cozum-icerik">
+            <b>Çözüm:</b> Doğru orantı payları: 6k, 9k ve 15k olur. Toplam para = 30k.<br>
+            En büyük (15k) ile en küçük (6k) arasındaki fark: 15k - 6k = 9k.<br>
+            9k = 72 TL  => k = 8 olur.<br>
+            Toplam para: 30k = 30 * 8 = 240 TL'dir.<br>
+            <b>Cevap:</b> 240 TL
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 7 <span class="puan">(10 Puan)</span>: <br>
+        Bir su deposunun %30'u doludur. Depoya 50 litre daha su eklendiğinde deponun yarısı dolmuş oluyor. Buna göre deponun tamamı kaç litredir?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c7')">Çözümü Göster/Gizle</button>
+        <div id="c7" class="cozum-icerik">
+            <b>Çözüm:</b> Deponun tamamına 100x diyelim. Başlangıçta 30x doludur.<br>
+            Deponun yarısı %50 yani 50x demektir.<br>
+            Aradaki fark: 50x - 30x = 20x'tir.<br>
+            20x = 50 litre ise, 100x bunun 5 katıdır. 50 * 5 = 250 litre olur.<br>
+            <b>Cevap:</b> 250 Litre
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 8 <span class="puan">(10 Puan)</span>: <br>
+        Bir annenin bugünkü yaşı, kızının bugünkü yaşının 4 katıdır. Kızı annenin bugünkü yaşına geldiğinde ikisinin yaşları toplamı 88 olacağına göre, annenin bugünkü yaşı kaçtır?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c8')">Çözümü Göster/Gizle</button>
+        <div id="c8" class="cozum-icerik">
+            <b>Çözüm:</b> Kızı = x, Anne = 4x yaşında olsun.<br>
+            Kızının annesinin yaşına (4x) gelmesi için 3x yıl geçmesi gerekir.<br>
+            3x yıl sonra: Kız = 4x, Anne = 4x + 3x = 7x yaşında olur.<br>
+            Yaşları toplamı: 4x + 7x = 11x olur.<br>
+            11x = 88  => x = 8.<br>
+            Annenin bugünkü yaşı: 4x = 4 * 8 = 32.<br>
+            <b>Cevap:</b> 32
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 9 <span class="puan">(10 Puan)</span>: <br>
+        Saatteki hızları 70 km ve 90 km olan iki araç aynı noktadan aynı anda zıt yönlere doğru harekete başlıyor. Kaç saat sonra aralarındaki mesafe 640 km olur?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c9')">Çözümü Göster/Gizle</button>
+        <div id="c9" class="cozum-icerik">
+            <b>Çözüm:</b> Zıt yönlü hareketlerde hızlar toplanır.<br>
+            Toplam Hız = 70 + 90 = 160 km/s.<br>
+            Yol = Hız * Zaman  => 640 = 160 * t<br>
+            t = 640 / 160 = 4 saat bulunur.<br>
+            <b>Cevap:</b> 4 Saat
+        </div>
+    </div>
+
+    <div class="soru-kutusu">
+        <div class="soru-metni">Soru 10 <span class="puan">(10 Puan)</span>: <br>
+        Kilosu 60 TL olan 4 kg fıstık ile kilosu 40 TL olan 6 kg leblebi karıştırılıyor. Oluşan yeni karışımın 1 kilogramı kaç TL olur?</div>
+        <textarea class="klavye-input" placeholder="Çözüm adımlarını ve cevabını buraya klavyeyle yaz..."></textarea>
+        <button class="cozum-butonu" onclick="acKapat('c10')">Çözümü Göster/Gizle</button>
+        <div id="c10" class="cozum-icerik">
+            <b>Çözüm:</b> Karışımın toplam maliyetini toplam kiloya böleceğiz:<br>
+            Fıstık maliyeti: 4 * 60 = 240 TL<br>
+            Leblebi maliyeti: 6 * 40 = 240 TL<br>
+            Toplam Maliyet = 240 + 240 = 480 TL<br>
+            Toplam Ağırlık = 4 + 6 = 10 kg<br>
+            1 kg Karışım fiyatı = 480 / 10 = 48 TL olur.<br>
+            <b>Cevap:</b> 48 TL
         </div>
     </div>
 
 </body>
 </html>
-
